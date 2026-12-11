@@ -4,7 +4,19 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<link rel="icon" href="data:," />
+<meta name="description" content="MR MUAVIA 05 — 36 trending AI tools ek hi jagah: AI video, image, writing, voice, music aur useful tools. Har tool par Free, Freemium ya Paid saaf likha hai." />
+<meta name="keywords" content="AI tools, free AI tools, AI video, AI image, ChatGPT, CapCut, ElevenLabs, Kling AI, MR MUAVIA 05" />
+<meta name="author" content="MR MUAVIA 05" />
+<meta name="theme-color" content="#6d28d9" />
+<link rel="canonical" href="https://mrmuaviaofficial.github.io/mr-muavia-05/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="MR MUAVIA 05 — Trending AI Tools Hub" />
+<meta property="og:description" content="36 trending AI tools ek hi jagah — video, image, writing, voice aur music. Free, Freemium aur Paid saaf likha hai." />
+<meta property="og:url" content="https://mrmuaviaofficial.github.io/mr-muavia-05/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="MR MUAVIA 05 — Trending AI Tools Hub" />
+<meta name="twitter:description" content="36 trending AI tools ek hi jagah — Free, Freemium aur Paid saaf likha hai." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236d28d9'/%3E%3Cstop offset='.55' stop-color='%23db2777'/%3E%3Cstop offset='1' stop-color='%23f59e0b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-size='20' font-weight='900' fill='white' text-anchor='middle'%3EM05%3C/text%3E%3C/svg%3E" />
 <title>MR MUAVIA 05 — Trending AI Tools Hub</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -176,6 +188,9 @@
   .method span{color:var(--muted);font-size:14px;text-align:right}
   @media(max-width:600px){.method span{text-align:left}}
 
+  .share-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+  .share-btn{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:10px 16px;font-weight:800;font-size:14px;cursor:pointer;min-height:44px;text-decoration:none;display:inline-flex;align-items:center;gap:7px}
+  .share-btn.wa{background:#25d366;border-color:#25d366;color:#06281a}
   footer{margin-top:38px;border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted);font-size:14px}
   footer .fbrand{font-family:Outfit,sans-serif;font-weight:900;color:var(--ink);font-size:18px}
   .foot-grid{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
@@ -206,7 +221,7 @@
   <div class="hero">
     <div class="hero-grid">
       <div class="hero-main">
-        <span class="pill"><span class="dot"></span> 24 trending tools ki mukammal list</span>
+        <span class="pill"><span class="dot"></span> 36 trending tools ki mukammal list</span>
         <h1>Har trending <span class="grad">AI tool</span>,<br>ek hi jagah.</h1>
         <p class="lead">Video banana ho, photo edit karni ho, script likhni ho ya AI voice chahiye — yahan woh saare tools hain jo aaj kal log sabse zyada istemal kar rahe hain. Kuch bilkul <b>free</b> hain, kuch <b>premium</b> — har tool par saaf likha hai.</p>
         <div class="searchbox">
@@ -219,8 +234,12 @@
           <button type="button" data-q="photo">🖼️ Photo / Image</button>
           <button type="button" data-q="likhna">✍️ Likhna / Script</button>
         </div>
+        <div class="share-row">
+          <a class="share-btn wa" id="waShare" href="#" target="_blank" rel="noopener">💬 WhatsApp par share karein</a>
+          <button class="share-btn" id="copyLink" type="button">🔗 Link copy karein</button>
+        </div>
         <div class="stats">
-          <div class="stat"><b>24</b><span>Tools listed</span></div>
+          <div class="stat"><b>36</b><span>Tools listed</span></div>
           <div class="stat"><b>5</b><span>Categories</span></div>
           <div class="stat"><b>Free + Paid</b><span>Har budget ke liye</span></div>
         </div>
@@ -484,7 +503,20 @@ var TOOLS = [
   {name:"iLovePDF", cat:"useful", catLabel:"Useful Tool", price:"Freemium", hot:false, init:"PDF", hue:"linear-gradient(135deg,#b91c1c,#ea580c)", desc:"PDF ka har kaam — merge, split, compress, Word se PDF aur PDF se Word. Students aur office dono ke liye lazmi tool.", best:"Har PDF kaam ke liye", url:"https://www.ilovepdf.com", tags:"pdf file convert merge compress useful"},
   {name:"TinyPNG", cat:"useful", catLabel:"Useful Tool", price:"Free", hot:false, init:"TP", hue:"linear-gradient(135deg,#65a30d,#16a34a)", desc:"Photo ka size chota karein baghair quality kharab kiye. Website aur WhatsApp par bhejne se pehle lazmi istemal karein.", best:"Photo compress karne ke liye", url:"https://tinypng.com", tags:"photo compress size image useful"},
   {name:"Photopea", cat:"useful", catLabel:"Useful Tool", price:"Free", hot:false, init:"PP", hue:"linear-gradient(135deg,#0e7490,#155e75)", desc:"Photoshop jaisa powerful photo editor, bilkul free aur browser mein chalta hai — kuch install karne ki zaroorat nahi.", best:"Free Photoshop alternative", url:"https://www.photopea.com", tags:"photo edit photoshop free useful"},
-  {name:"Smallpdf", cat:"useful", catLabel:"Useful Tool", price:"Freemium", hot:false, init:"SP", hue:"linear-gradient(135deg,#dc2626,#7c3aed)", desc:"PDF tools ka dusra mashhoor naam — e-sign, compress aur convert ke saath saaf aur asaan interface.", best:"PDF sign aur convert", url:"https://smallpdf.com", tags:"pdf sign convert file useful"}
+  {name:"Smallpdf", cat:"useful", catLabel:"Useful Tool", price:"Freemium", hot:false, init:"SP", hue:"linear-gradient(135deg,#dc2626,#7c3aed)", desc:"PDF tools ka dusra mashhoor naam — e-sign, compress aur convert ke saath saaf aur asaan interface.", best:"PDF sign aur convert", url:"https://smallpdf.com", tags:"pdf sign convert file useful"},
+  // NAYE TOOLS
+  {name:"Hailuo AI", cat:"video", catLabel:"AI Video", price:"Freemium", hot:true, init:"HA", hue:"linear-gradient(135deg,#0ea5e9,#6d28d9)", desc:"MiniMax ka AI video tool — photo ya text se awaaz ke saath realistic video clips. Naye account par trial credits milte hain.", best:"Awaaz wali AI video clips", url:"https://hailuoai.video", tags:"video ai sound minimax clip"},
+  {name:"Luma Dream Machine", cat:"video", catLabel:"AI Video", price:"Freemium", hot:false, init:"LU", hue:"linear-gradient(135deg,#111827,#0891b2)", desc:"Photo ko natural motion wali video mein badalta hai. Cinematic shots aur smooth camera movement ke liye mashhoor.", best:"Photo se cinematic video", url:"https://lumalabs.ai/dream-machine", tags:"video photo cinematic motion"},
+  {name:"HeyGen", cat:"video", catLabel:"AI Video", price:"Freemium", hot:true, init:"HG", hue:"linear-gradient(135deg,#7c3aed,#06b6d4)", desc:"AI avatar aapki script bol kar video bana deta hai — camera ke samne aane ki zaroorat nahi. Video translation bhi karta hai.", best:"Bolne wala AI avatar video", url:"https://www.heygen.com", tags:"video avatar talking presenter translation"},
+  {name:"Recraft", cat:"image", catLabel:"AI Image", price:"Freemium", hot:false, init:"RC", hue:"linear-gradient(135deg,#db2777,#f59e0b)", desc:"Logo, icon aur vector design banane ka AI tool. Brand design aur saaf illustration ke liye bohat acha.", best:"Logo aur vector design", url:"https://www.recraft.ai", tags:"photo image logo vector icon design"},
+  {name:"Adobe Firefly", cat:"image", catLabel:"AI Image", price:"Freemium", hot:false, init:"FF", hue:"linear-gradient(135deg,#7c2d12,#db2777)", desc:"Adobe ka AI image tool — photo banana, edit karna aur background badalna, Photoshop wali quality ke saath.", best:"Photo edit aur AI image", url:"https://firefly.adobe.com", tags:"photo image adobe edit background"},
+  {name:"Google Gemini", cat:"writing", catLabel:"AI Writing", price:"Freemium", hot:true, init:"GE", hue:"linear-gradient(135deg,#1d4ed8,#db2777)", desc:"Google ka AI assistant — sawal jawab, likhai, photo banana aur research. Google account se free shuru ho jata hai.", best:"Roz-marra AI madad aur photo", url:"https://gemini.google.com", tags:"likhna chat google photo research urdu"},
+  {name:"Perplexity", cat:"writing", catLabel:"AI Writing", price:"Freemium", hot:false, init:"PX", hue:"linear-gradient(135deg,#0f766e,#111827)", desc:"AI search engine jo jawab ke saath sources bhi deta hai — maloomat check karne aur research ke liye best.", best:"Sources ke saath research", url:"https://www.perplexity.ai", tags:"likhna research search sawal sources"},
+  {name:"NotebookLM", cat:"writing", catLabel:"AI Writing", price:"Freemium", hot:true, init:"NB", hue:"linear-gradient(135deg,#b45309,#16a34a)", desc:"Google ka study tool — apni PDF aur notes dein, ye unhi se sawalon ke jawab aur audio summary bana deta hai. Students ke liye kamaal.", best:"Parhai aur notes samajhne ke liye", url:"https://notebooklm.google.com", tags:"likhna parhai notes pdf student study"},
+  {name:"Microsoft Copilot", cat:"writing", catLabel:"AI Writing", price:"Freemium", hot:false, init:"CO", hue:"linear-gradient(135deg,#2563eb,#db2777)", desc:"Microsoft ka AI assistant — chat, likhai aur image banana free mein. Word aur Excel walon ke liye khaas faida.", best:"Office kaam aur AI chat", url:"https://copilot.microsoft.com", tags:"likhna chat office word excel"},
+  {name:"Udio", cat:"voice", catLabel:"Voice & Music", price:"Freemium", hot:false, init:"UD", hue:"linear-gradient(135deg,#6d28d9,#f59e0b)", desc:"Text se poora gana banane wala dusra bada naam — Suno ka mashhoor muqabla. Music quality bohat achi hai.", best:"AI gana / music banana", url:"https://www.udio.com", tags:"music gana song audio"},
+  {name:"Gamma", cat:"useful", catLabel:"Useful Tool", price:"Freemium", hot:true, init:"GA", hue:"linear-gradient(135deg,#7c3aed,#db2777)", desc:"Sirf topic likhein aur poori presentation tayyar — slides, design aur text sab AI bana deta hai. Student aur office dono ke liye.", best:"AI presentation / slides", url:"https://gamma.app", tags:"presentation slides useful student office"},
+  {name:"DeepL", cat:"useful", catLabel:"Useful Tool", price:"Freemium", hot:false, init:"DL", hue:"linear-gradient(135deg,#0e7490,#1d4ed8)", desc:"Sabse sahi tarjuma (translation) karne wala tool — English se Urdu aur dusri zabanon mein natural tarjuma.", best:"Sahi aur natural tarjuma", url:"https://www.deepl.com", tags:"tarjuma translation english urdu useful"}
 ];
 
 var state = { cat:"all", price:"all", q:"" };
@@ -542,6 +574,15 @@ input.addEventListener("keydown", function(e){ if(e.key==="Enter") doSearch(); }
 document.querySelector(".quick").addEventListener("click", function(e){
   var b = e.target.closest("[data-q]"); if(!b) return;
   input.value = b.getAttribute("data-q"); doSearch();
+});
+var pageUrl = "https://mrmuaviaofficial.github.io/mr-muavia-05/";
+var shareText = "MR MUAVIA 05 — 36 trending AI tools ek hi jagah (Free, Freemium aur Paid saaf likha hai): ";
+document.getElementById("waShare").href = "https://wa.me/?text=" + encodeURIComponent(shareText + pageUrl);
+document.getElementById("copyLink").addEventListener("click", function(){
+  var btn = this;
+  function done(){ btn.textContent = "✅ Link copy ho gaya!"; setTimeout(function(){ btn.textContent = "🔗 Link copy karein"; }, 2200); }
+  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(pageUrl).then(done, done); }
+  else { var ta=document.createElement("textarea"); ta.value=pageUrl; document.body.appendChild(ta); ta.select(); try{document.execCommand("copy");}catch(e){} document.body.removeChild(ta); done(); }
 });
 </script>
 </body>
