@@ -191,6 +191,11 @@
   .share-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
   .share-btn{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:10px 16px;font-weight:800;font-size:14px;cursor:pointer;min-height:44px;text-decoration:none;display:inline-flex;align-items:center;gap:7px}
   .share-btn.wa{background:#25d366;border-color:#25d366;color:#06281a}
+  .wa-float{position:fixed;right:16px;bottom:16px;z-index:50;background:#25d366;color:#06281a;font-weight:900;text-decoration:none;border-radius:999px;padding:13px 18px;box-shadow:0 10px 26px rgba(0,0,0,.28);font-size:15px;display:inline-flex;align-items:center;gap:8px}
+  .contact-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+  .contact-btn{text-decoration:none;font-weight:800;border-radius:999px;padding:11px 17px;min-height:46px;display:inline-flex;align-items:center;gap:8px;font-size:14.5px;border:1px solid var(--line);background:var(--chip);color:var(--ink)}
+  .contact-btn.wa{background:#25d366;border-color:#25d366;color:#06281a}
+  .contact-btn.yt{background:#ff0000;border-color:#ff0000;color:#fff}
   footer{margin-top:38px;border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted);font-size:14px}
   footer .fbrand{font-family:Outfit,sans-serif;font-weight:900;color:var(--ink);font-size:18px}
   .foot-grid{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
@@ -467,11 +472,16 @@
       <div>
         <div class="fbrand">MR MUAVIA 05</div>
         <div>Trending AI Tools Hub — video, image, writing, voice aur roz-marra ke useful tools, ek hi jagah.</div>
+        <div class="contact-row">
+          <a class="contact-btn wa" href="https://wa.me/923109972073" target="_blank" rel="noopener">💬 WhatsApp par rabta karein</a>
+          <a class="contact-btn yt" href="https://www.youtube.com/@MR-WORLD-05-c9e" target="_blank" rel="noopener">▶️ YouTube: MR-WORLD-05</a>
+        </div>
       </div>
       <div style="max-width:46ch">Saare tools un ki apni companies ke hain aur un ke naam unhi ke trademarks hain. Ye website sirf un tak pohanchne ka asaan zariya hai. Kisi tool ka premium lene se pehle us ki official website par price aur plan zaroor check karein.</div>
     </div>
   </footer>
 </main>
+<a class="wa-float" href="https://wa.me/923109972073" target="_blank" rel="noopener" aria-label="WhatsApp par rabta karein">💬 WhatsApp</a>
 
 <script>
 var TOOLS = [
